@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "react",
+      "description": "React logo",
+      "imageUrl": "https://images.unsplash.com/photo-1758582268064-1ad3b2699ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxSZWFjdCUyMGxvZ298ZW58MHx8fHwxNzY4NjU3OTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "React logo"
+    },
+    {
+      "id": "vue",
+      "description": "Vue.js logo",
+      "imageUrl": "https://images.unsplash.com/photo-1599686100490-c386c444baf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxWdWVqcyUyMGxvZ298ZW58MHx8fHwxNzY4NjU3OTEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Vuejs logo"
+    },
+    {
+      "id": "svelte",
+      "description": "Svelte logo",
+      "imageUrl": "https://images.unsplash.com/photo-1708658223534-f4a3db0ec7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxTdmVsdGUlMjBsb2dvfGVufDB8fHx8MTc2ODY1NzkxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Svelte logo"
+    },
+    {
+      "id": "angular",
+      "description": "Angular logo",
+      "imageUrl": "https://images.unsplash.com/photo-1744646363639-b75b02808313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxBbmd1bGFyJTIwbG9nb3xlbnwwfHx8fDE3Njg2NTc5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Angular logo"
+    },
+    {
+      "id": "admin",
+      "description": "Admin user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1724435811349-32d27f4d5806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzY4NTcwNzcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    }
+  ]
 }
